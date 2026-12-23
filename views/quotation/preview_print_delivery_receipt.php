@@ -18,7 +18,7 @@ use yii\web\View;
 
     <div style="width: 100%; vertical-align: top">
         <div class="mb-1" style=" float: left; width: 46%">
-            <table class="table">
+            <table style="font-size: 12pt" class="table">
                 <tbody>
                 <tr>
                     <td class="border-end-0">To</td>
@@ -37,8 +37,8 @@ use yii\web\View;
                         <?php
                         array_filter($quotation->customer->cardPersonInCharges, function ($element) {
                             echo !empty($element->nama)
-                                ? $element->nama . '; '
-                                : '';
+                                    ? $element->nama . '; '
+                                    : '';
                         })
                         ?>
                     </td>
@@ -50,8 +50,8 @@ use yii\web\View;
                         <?php
                         array_filter($quotation->customer->cardPersonInCharges, function ($element) {
                             echo !empty($element->telepon)
-                                ? $element->telepon . '; '
-                                : '';
+                                    ? $element->telepon . '; '
+                                    : '';
                         })
                         ?>
                     </td>
@@ -63,8 +63,8 @@ use yii\web\View;
                         <?php
                         array_filter($quotation->customer->cardPersonInCharges, function ($element) {
                             echo !empty($element->email)
-                                ? $element->email . '; '
-                                : '';
+                                    ? $element->email . '; '
+                                    : '';
                         })
                         ?>
                     </td>
@@ -73,7 +73,7 @@ use yii\web\View;
             </table>
         </div>
         <div class="mb-1" style=" float: right; width: 52%">
-            <table class="table">
+            <table style="font-size: 12pt" class="table">
                 <tbody>
                 <tr>
                     <td class="border-end-0">No.</td>
@@ -115,7 +115,7 @@ use yii\web\View;
 
     <div style="clear: both"></div>
 
-    <table class="table table-grid-view table-bordered table-dot-matrix mt-1">
+    <table style="font-size: 12pt" class="table table-grid-view table-bordered table-dot-matrix mt-1">
         <thead>
         <tr>
             <td style="width: 2px">NO</td>
@@ -136,8 +136,8 @@ use yii\web\View;
                 <td>
                     <?= $detail->quotationBarang->barang->nama ?>
                     <?= !empty($detail->quotationBarang->barang->keterangan)
-                        ? (' - ' . $detail->quotationBarang->barang->keterangan)
-                        : ''
+                            ? (' - ' . $detail->quotationBarang->barang->keterangan)
+                            : ''
                     ?>
                 </td>
                 <!--  <td class="text-end">
